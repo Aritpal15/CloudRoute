@@ -1,0 +1,24 @@
+[project]
+name = "cloudroute-api"
+version = "0.1.0"
+description = "Local-first API for CloudRoute migration planning"
+requires-python = ">=3.11"
+dependencies = [
+    "alembic>=1.14,<2",
+    "fastapi>=0.115,<1",
+    "python-hcl2>=8.2,<9",
+    "psycopg[binary]>=3.2,<4",
+    "PyYAML>=6.0,<7",
+    "sqlalchemy>=2.0,<3",
+    "uvicorn[standard]>=0.32,<1",
+]
+
+[project.optional-dependencies]
+dev = [
+    "httpx2>=2,<3",
+    "pytest>=9.0.3,<10",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"

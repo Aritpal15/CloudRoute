@@ -1,0 +1,39 @@
+# Secrets and environment configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local databases and generated data
+*.db
+*.sqlite
+*.sqlite3
+data/
+reports/generated/
+
+# JavaScript / Next.js
+node_modules/
+.next/
+out/
+dist/
+coverage/
+.turbo/
+*.tsbuildinfo
+
+# Python
+.venv/
+venv/
+.uv-cache/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Runtime and editor files
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
