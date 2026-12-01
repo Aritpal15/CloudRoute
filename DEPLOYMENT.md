@@ -36,6 +36,6 @@ Supply database credentials through the deployment platform's secret manager. Pr
 - Confirm ingress, CORS, health checks, database backups, migration execution, and log retention in the selected hosting platform.
 - Decide whether browser-only storage meets the product's data retention and recovery requirements. Current projects are not sent to the API or stored in PostgreSQL.
 - Review the supported AWS price profiles and exclusions. EC2 and EBS estimates fail closed when the AWS source file exceeds the bounded reader.
-- Run the checks listed in `TASKS.md` and review dependency audit output for the exact lockfiles being deployed.
+- Run the frontend type check and production build, the backend test suite, and dependency audits against the lockfiles being deployed.
 
 This repository does not define a cloud provider, container image, infrastructure stack, or production secrets. Those should be supplied by the deployment environment.
